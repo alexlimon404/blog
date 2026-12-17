@@ -1,9 +1,9 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "alexlimon404/blog",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "SEO-oriented publishing platform built with Laravel 12 and Filament 5.",
+    "keywords": ["php", "laravel", "laravel-12", "filament", "cms", "seo", "web-push"],
     "license": "MIT",
     "require": {
         "php": "^8.2",
@@ -54,7 +54,7 @@
         ],
         "post-create-project-cmd": [
             "@php artisan key:generate --ansi",
-            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"" ,
             "@php artisan migrate --graceful --ansi"
         ],
         "dev": [
